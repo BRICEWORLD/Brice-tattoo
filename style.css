@@ -68,3 +68,78 @@
     color: #ddd;
   }
 }
+
+
+/* BRICE TATTOO - MOBILE HERO REFINEMENT */
+@media (max-width: 620px) {
+
+  .hero {
+    min-height: 690px;
+    padding: 55px 7% 38px;
+    display: flex;
+    align-items: flex-end;
+
+    background-image:
+      linear-gradient(
+        to top,
+        rgba(11,11,11,.96) 0%,
+        rgba(11,11,11,.65) 30%,
+        transparent 72%
+      ),
+      linear-gradient(
+        90deg,
+        rgba(11,11,11,.10),
+        rgba(11,11,11,.20)
+      ),
+      url("hero-tattoo.webp") !important;
+
+    background-size: cover !important;
+    background-position: center 24% !important;
+    background-repeat: no-repeat !important;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+    margin-top: auto;
+    text-align: right;
+  }
+
+  .hero h1 {
+    font-size: 49px;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin: 18px 0;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 2;
+  }
+
+  .hero-actions {
+    margin-top: 22px;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .hero-meta {
+    display: none;
+  }
+
+  .hero-art,
+  .vertical-label {
+    display: none !important;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero {
+    min-height: 660px;
+  }
+}
