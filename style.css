@@ -1,21 +1,156 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#0b0b0b;color:#f1f0ed;font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.top-line{height:3px;background:linear-gradient(90deg,#777,#eee,#555)}.site-header{height:82px;padding:0 6.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #252525;background:#0b0b0bf2;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}.brand{display:flex;align-items:center;gap:10px;direction:ltr}.brand-mark{font:900 32px/1 Arial;letter-spacing:-4px;border:1px solid #777;padding:5px 10px 7px}.brand-mark span{color:#888}.brand-name{font:600 14px/1.2 Arial;letter-spacing:2px}.brand-name b{font-weight:300;color:#aaa}.brand-name small{display:block;font:8px Arial;letter-spacing:2.4px;color:#777;margin-top:6px}.main-nav{display:flex;gap:30px;font-size:12px;color:#aaa}.main-nav a:hover,.text-link:hover,.under-link:hover{color:#fff}.header-cta{font-size:11px;border:1px solid #555;padding:8px 15px;direction:rtl}.header-cta span{margin-right:8px}.menu-toggle{display:none;background:none;border:0;color:white;font-size:23px}.hero{min-height:640px;position:relative;overflow:hidden;padding:100px 11% 60px;display:flex;align-items:center;background:radial-gradient(ellipse at 75% 45%,#252525 0,#111 34%,#090909 70%)}.hero:after{content:"";position:absolute;inset:0;opacity:.13;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#aaa 4px);pointer-events:none}.hero-content{position:relative;z-index:2;max-width:530px}.eyebrow,.section-kicker{font:10px Arial;letter-spacing:2.5px;color:#999;direction:ltr}.eyebrow span{display:inline-block;width:25px;height:1px;background:#ddd;vertical-align:middle;margin-right:9px}.hero h1{font-size:clamp(54px,8vw,100px);line-height:1.12;margin:26px 0;font-weight:800;letter-spacing:-4px}.hero h1 em,.intro h2 em,.section-heading h2 em,.meaning-copy h2 em,.lettering-inner h2 em,.contact-inner h2 em{font-style:normal;color:#888}.hero-copy{max-width:430px;color:#aaa;font-size:14px;line-height:2.2}.hero-actions{display:flex;align-items:center;gap:28px;margin-top:35px}.btn{display:inline-flex;gap:22px;align-items:center;padding:12px 21px;font-size:12px}.btn-light{background:#e8e7e3;color:#111}.btn-light:hover{background:#fff}.text-link,.under-link{font-size:12px;color:#aaa}.hero-meta{display:flex;align-items:center;gap:13px;margin-top:80px;color:#777;font:9px Arial;letter-spacing:1.5px;direction:ltr}.hero-meta i{width:48px;height:1px;background:#555}.hero-art{position:absolute;width:420px;height:480px;left:11%;top:85px;opacity:.9}.art-ring{position:absolute;border:1px solid #555;border-radius:50%;width:360px;height:360px;left:30px;top:50px}.ring-two{width:275px;height:275px;left:72px;top:92px;border-style:dashed;border-color:#777}.art-cross{position:absolute;top:45px;left:190px;font-size:45px;color:#aaa}.art-word{position:absolute;top:145px;left:100px;font:900 66px/.85 Arial;letter-spacing:-5px;color:#ddd;transform:rotate(-9deg)}.art-word span{color:#777}.art-caption{position:absolute;bottom:40px;left:90px;font:9px Arial;letter-spacing:3px;color:#888}.art-number{position:absolute;right:5px;top:230px;font:10px Arial;color:#777;writing-mode:vertical-rl}.vertical-label{position:absolute;right:4%;top:43%;writing-mode:vertical-rl;font:9px Arial;letter-spacing:3px;color:#555}.section-wrap{max-width:1180px;margin:auto;padding-left:6%;padding-right:6%}.intro{padding-top:110px;padding-bottom:110px}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin:25px 0 55px}.intro h2,.section-heading h2,.meaning-copy h2,.lettering-inner h2,.contact-inner h2{font-size:clamp(38px,5vw,62px);line-height:1.35;margin:0;font-weight:700}.intro-grid>div{max-width:420px;color:#999;font-size:13px}.under-link{display:inline-block;margin-top:16px;border-bottom:1px solid #666;padding-bottom:5px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.category-card{min-height:225px;padding:19px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}.cat-dark{background:#202020}.cat-grey{background:#383838}.cat-paper{background:#d9d7d1;color:#171717}.cat-outline{border:1px solid #444;background:#101010}.cat-index{font:9px Arial;letter-spacing:1.5px;opacity:.6;direction:ltr}.category-card strong{font-size:22px;z-index:1}.category-card small{font-size:10px;opacity:.65;z-index:1}.cat-arrow{position:absolute;left:17px;bottom:15px;font-size:18px}.cat-graphic{position:absolute;font-family:Georgia,serif;opacity:.12;line-height:1}.black-graphic{font-size:180px;right:50px;top:30px}.minimal-graphic{font-size:180px;right:50px;top:20px}.letter-graphic{font-size:170px;right:50px;top:25px}.symbol-graphic{font-size:150px;right:55px;top:35px}.gallery-section{background:#e8e7e2;color:#151515;padding:105px 0}.gallery-section .section-kicker{color:#777}.section-heading{display:flex;align-items:end;justify-content:space-between;margin:22px 0 35px}.section-heading p{font-size:12px;color:#777;margin:8px 0 0}.collection-count{font:9px Arial;letter-spacing:1.5px;color:#777;direction:ltr}.gallery-tools{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:25px}.search-box{display:flex;align-items:center;gap:10px;border-bottom:1px solid #aaa;padding:5px 0;width:230px}.search-box span{font-size:24px;color:#777}.search-box input{background:none;border:0;outline:0;font:12px "Vazirmatn";width:100%;color:#111}.filter-row{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid #bbb;background:transparent;padding:6px 15px;border-radius:30px;font:11px "Vazirmatn";cursor:pointer;color:#555}.filter.active,.filter:hover{background:#171717;color:#fff;border-color:#171717}.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px 16px}.tattoo-card{min-width:0}.tattoo-visual{height:310px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#c9c7c1;color:#161616}.tattoo-visual:before{content:"";position:absolute;width:70%;height:130%;border:1px solid #999;border-radius:50%;transform:rotate(22deg);opacity:.45}.visual-tag{position:absolute;top:14px;left:15px;font:9px Arial;letter-spacing:1.4px;color:#555;direction:ltr}.visual-note{position:absolute;bottom:15px;right:16px;font:8px Arial;letter-spacing:2px;color:#555;direction:ltr}.lion-symbol{font-size:140px;line-height:1;color:#161616;text-shadow:4px 4px 0 #aaa;transform:rotate(-12deg)}.moon-symbol{font:190px Georgia;color:#202020;transform:rotate(-20deg)}.type-symbol{font-size:64px;font-weight:800;line-height:1.25;text-align:center;transform:rotate(-8deg)}.compass-symbol{font-size:170px;color:#252525}.abstract-symbol{font:200px Georgia;color:#171717;transform:rotate(-25deg)}.line-symbol{font:190px Georgia;color:#171717}.visual-lion{background:linear-gradient(140deg,#d2d0ca,#aaa9a4)}.visual-moon{background:linear-gradient(25deg,#b9b8b2,#e0dfd9)}.visual-type{background:#d5d3cd}.visual-compass{background:linear-gradient(130deg,#d9d7d1,#b7b5af)}.visual-abstract{background:#c1bfba}.visual-line{background:linear-gradient(30deg,#e1dfd9,#bdbbb5)}.card-info{display:flex;justify-content:space-between;padding:12px 2px;border-bottom:1px solid #c5c3bd}.card-info h3{font-size:14px;margin:0;font-weight:600}.card-info p{font-size:10px;color:#777;margin:1px 0}.card-info>span{font:10px Arial;color:#888;padding-top:5px}.disclaimer{font-size:10px;color:#777;margin-top:25px}.empty-state{text-align:center;padding:35px;color:#666}.meaning-section{padding-top:115px;padding-bottom:115px;display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.meaning-art{height:430px;background:radial-gradient(circle,#343434,#151515 60%,#0b0b0b);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.meaning-art:before,.meaning-art:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #555;border-radius:50%}.meaning-art:after{width:220px;height:220px;border-style:dashed}.meaning-art span{font-size:180px;color:#aaa;z-index:1}.meaning-art small{position:absolute;bottom:25px;font:9px Arial;letter-spacing:3px;color:#777}.meaning-copy h2{margin:22px 0}.meaning-copy>p{font-size:12px;color:#999;max-width:440px}.meaning-list{margin-top:30px;border-top:1px solid #333}.meaning-list a{display:flex;align-items:center;gap:18px;padding:13px 0;border-bottom:1px solid #333;font-size:12px}.meaning-list a span{font:10px Arial;color:#777}.meaning-list a b{margin-right:auto;font-size:16px;color:#888}.lettering-section{background:#1b1b1b;padding:100px 0}.lettering-inner{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px}.lettering-inner h2{margin:22px 0}.lettering-inner p{font-size:12px;color:#aaa;max-width:450px;margin-bottom:28px}.lettering-sample{height:300px;border:1px solid #4a4a4a;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:linear-gradient(145deg,#252525,#111)}.lettering-sample:before{content:"";position:absolute;inset:15px;border:1px solid #333}.lettering-sample>span{font:70px Georgia;color:#666;line-height:.7}.lettering-sample strong{font-size:50px;line-height:1.4;text-align:center}.lettering-sample small{font:9px Arial;letter-spacing:4px;color:#777;margin-top:12px}.guides-section{padding-top:105px;padding-bottom:110px}.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px}.guide-card{border:1px solid #333;padding:25px;min-height:210px;position:relative;transition:.2s}.guide-card:hover{background:#171717;border-color:#777;transform:translateY(-3px)}.guide-card>span{font:9px Arial;letter-spacing:1.5px;color:#777;direction:ltr}.guide-card h3{font-size:17px;margin:27px 0 8px}.guide-card p{font-size:11px;color:#888}.guide-card b{position:absolute;left:22px;bottom:20px;color:#888}.contact-section{background:#deddd8;color:#151515;padding:90px 0}.contact-inner{display:flex;justify-content:space-between;align-items:center}.contact-inner .section-kicker{color:#777}.contact-inner h2{margin:20px 0}.contact-inner p{font-size:12px;color:#666}.contact-stamp{width:185px;height:185px;border:1px solid #888;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;font:900 27px/.9 Arial;letter-spacing:1px;transform:rotate(-12deg)}.contact-stamp span{color:#777}.contact-stamp small{font:7px Arial;letter-spacing:2px;margin-top:10px}.footer{padding:35px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer p{font-size:11px;color:#888}.copyright{font:8px Arial;letter-spacing:1.2px;color:#666;direction:ltr}.footer-brand .brand-mark{font-size:24px}.footer-brand .brand-name{font-size:11px}.footer-brand .brand-name small{font-size:7px}
-@media(max-width:850px){.main-nav{gap:14px}.hero{padding-right:8%;min-height:590px}.hero-art{left:-40px;opacity:.45}.hero-content{max-width:500px}.category-grid{grid-template-columns:repeat(2,1fr)}.meaning-section{gap:35px}.gallery-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){.site-header{height:68px;padding:0 5%}.menu-toggle{display:block;order:3}.main-nav{display:none;position:absolute;top:68px;right:0;left:0;background:#111;padding:18px 7%;flex-direction:column;border-bottom:1px solid #333}.main-nav.open{display:flex}.header-cta{display:none}.brand-mark{font-size:26px}.brand-name{font-size:12px}.hero{min-height:590px;padding:75px 7% 45px}.hero-art{width:320px;left:-125px;top:150px;opacity:.25}.hero h1{font-size:64px}.hero-copy{font-size:12px;max-width:340px}.hero-meta{margin-top:65px}.vertical-label{display:none}.section-wrap{padding-left:6%;padding-right:6%}.intro,.gallery-section,.guides-section{padding-top:75px;padding-bottom:75px}.intro-grid{grid-template-columns:1fr;gap:18px;margin-bottom:32px}.intro h2,.section-heading h2,.meaning-copy h2,.lettering-inner h2,.contact-inner h2{font-size:43px}.category-card{min-height:180px;padding:14px}.category-card strong{font-size:18px}.cat-graphic{right:25px}.gallery-tools{align-items:stretch;flex-direction:column}.search-box{width:100%}.gallery-grid{gap:18px 10px}.tattoo-visual{height:225px}.lion-symbol{font-size:100px}.moon-symbol{font-size:140px}.type-symbol{font-size:43px}.compass-symbol{font-size:125px}.abstract-symbol{font-size:140px}.line-symbol{font-size:135px}.card-info h3{font-size:12px}.card-info p{font-size:9px}.collection-count{display:none}.meaning-section{padding-top:75px;padding-bottom:75px;grid-template-columns:1fr;gap:35px}.meaning-art{height:280px}.meaning-art span{font-size:130px}.lettering-section{padding:75px 0}.lettering-inner{grid-template-columns:1fr;gap:35px}.lettering-sample{height:250px}.lettering-sample strong{font-size:42px}.guide-grid{grid-template-columns:1fr}.guide-card{min-height:170px}.contact-section{padding:70px 0}.contact-inner{align-items:flex-start;gap:20px}.contact-stamp{width:110px;height:110px;font-size:17px;flex-shrink:0;margin-top:35px}.contact-stamp small{font-size:5px}.footer{flex-wrap:wrap}.footer p{order:3;width:100%;margin:0}.copyright{font-size:7px}}
-@media(max-width:390px){.hero h1{font-size:54px}.category-card{min-height:165px}.gallery-grid{grid-template-columns:1fr 1fr}.tattoo-visual{height:190px}.filter{padding:5px 11px}.contact-stamp{display:none}}  
 
+/* =========================================
+   BRICE TATTOO — COMPLETE STYLESHEET
+   Desktop + Tablet + Mobile
+   ========================================= */
 
-/* =================================
-   BRICE TATTOO - HERO BACKGROUND
-   ================================= */
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: #f1f0ed;
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* TOP LINE */
+.top-line {
+  height: 3px;
+  background: linear-gradient(90deg, #777, #eee, #555);
+}
+
+/* HEADER */
+.site-header {
+  height: 82px;
+  padding: 0 6.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #252525;
+  background: rgba(11, 11, 11, .96);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(14px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  direction: ltr;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  font: 900 32px/1 Arial;
+  letter-spacing: -4px;
+  border: 1px solid #777;
+  padding: 5px 10px 7px;
+}
+
+.brand-mark span {
+  color: #888;
+}
+
+.brand-name {
+  font: 600 14px/1.2 Arial;
+  letter-spacing: 2px;
+}
+
+.brand-name b {
+  font-weight: 300;
+  color: #aaa;
+}
+
+.brand-name small {
+  display: block;
+  font: 8px Arial;
+  letter-spacing: 2.4px;
+  color: #777;
+  margin-top: 6px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 30px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.main-nav a {
+  transition: color .2s ease;
+}
+
+.main-nav a:hover,
+.text-link:hover,
+.under-link:hover {
+  color: #fff;
+}
+
+.header-cta {
+  font-size: 11px;
+  border: 1px solid #555;
+  padding: 8px 15px;
+  direction: rtl;
+  transition: .2s ease;
+}
+
+.header-cta:hover {
+  background: #eee;
+  color: #111;
+}
+
+.header-cta span {
+  margin-right: 8px;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+/* =========================================
+   HERO — DESKTOP
+   ========================================= */
 
 .hero {
-  min-height: 720px;
-  background:
+  min-height: 680px;
+  position: relative;
+  overflow: hidden;
+  padding: 100px 11% 60px;
+  display: flex;
+  align-items: center;
+
+  background-image:
     linear-gradient(
       90deg,
-      rgba(11,11,11,.12) 0%,
-      rgba(11,11,11,.38) 45%,
-      rgba(11,11,11,.82) 100%
+      rgba(11,11,11,.10) 0%,
+      rgba(11,11,11,.30) 42%,
+      rgba(11,11,11,.88) 100%
     ),
     linear-gradient(
       0deg,
@@ -31,48 +166,900 @@
   background-repeat: no-repeat;
 }
 
-/* حذف طرح گرافیکی قدیمی */
-.hero-art,
+.hero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .05;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 3px,
+      #aaa 4px
+    );
+  pointer-events: none;
+}
+
+.hero-noise {
+  display: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 530px;
+  text-shadow: 0 2px 12px rgba(0,0,0,.65);
+}
+
+.eyebrow,
+.section-kicker {
+  font: 10px Arial;
+  letter-spacing: 2.5px;
+  color: #999;
+  direction: ltr;
+}
+
+.eyebrow span {
+  display: inline-block;
+  width: 25px;
+  height: 1px;
+  background: #ddd;
+  vertical-align: middle;
+  margin-right: 9px;
+}
+
+.hero h1 {
+  font-size: clamp(54px, 8vw, 100px);
+  line-height: 1.12;
+  margin: 26px 0;
+  font-weight: 800;
+  letter-spacing: -4px;
+}
+
+.hero h1 em,
+.intro h2 em,
+.section-heading h2 em,
+.meaning-copy h2 em,
+.lettering-inner h2 em,
+.contact-inner h2 em {
+  font-style: normal;
+  color: #888;
+}
+
+.hero-copy {
+  max-width: 430px;
+  color: #ccc;
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 35px;
+}
+
+.btn {
+  display: inline-flex;
+  gap: 22px;
+  align-items: center;
+  padding: 12px 21px;
+  font-size: 12px;
+  transition: .2s ease;
+}
+
+.btn-light {
+  background: #e8e7e3;
+  color: #111;
+}
+
+.btn-light:hover {
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.text-link,
+.under-link {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 80px;
+  color: #aaa;
+  font: 9px Arial;
+  letter-spacing: 1.5px;
+  direction: ltr;
+}
+
+.hero-meta i {
+  width: 48px;
+  height: 1px;
+  background: #777;
+}
+
+/* OLD HERO ART */
+.hero-art {
+  display: none !important;
+}
+
 .vertical-label {
   display: none !important;
 }
 
-/* هماهنگی نوشته‌ها با تصویر */
-.hero-content {
+/* =========================================
+   INTRO
+   ========================================= */
+
+.section-wrap {
+  max-width: 1180px;
+  margin: auto;
+  padding-left: 6%;
+  padding-right: 6%;
+}
+
+.intro {
+  padding-top: 110px;
+  padding-bottom: 110px;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: end;
+  margin: 25px 0 55px;
+}
+
+.intro h2,
+.section-heading h2,
+.meaning-copy h2,
+.lettering-inner h2,
+.contact-inner h2 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.35;
+  margin: 0;
+  font-weight: 700;
+}
+
+.intro-grid > div {
+  max-width: 420px;
+  color: #999;
+  font-size: 13px;
+}
+
+.under-link {
+  display: inline-block;
+  margin-top: 16px;
+  border-bottom: 1px solid #666;
+  padding-bottom: 5px;
+}
+
+/* CATEGORY CARDS */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.category-card {
+  min-height: 225px;
+  padding: 19px;
   position: relative;
-  z-index: 3;
-  text-shadow: 0 2px 12px rgba(0,0,0,.65);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform .25s ease;
 }
 
-.hero:after {
-  opacity: .06;
+.category-card:hover {
+  transform: translateY(-5px);
 }
 
-/* تنظیم مخصوص موبایل */
-@media (max-width: 620px) {
+.cat-dark {
+  background: #202020;
+}
+
+.cat-grey {
+  background: #383838;
+}
+
+.cat-paper {
+  background: #d9d7d1;
+  color: #171717;
+}
+
+.cat-outline {
+  border: 1px solid #444;
+  background: #101010;
+}
+
+.cat-index {
+  font: 9px Arial;
+  letter-spacing: 1.5px;
+  opacity: .6;
+  direction: ltr;
+}
+
+.category-card strong {
+  font-size: 22px;
+  z-index: 1;
+}
+
+.category-card small {
+  font-size: 10px;
+  opacity: .65;
+  z-index: 1;
+}
+
+.cat-arrow {
+  position: absolute;
+  left: 17px;
+  bottom: 15px;
+  font-size: 18px;
+}
+
+.cat-graphic {
+  position: absolute;
+  font-family: Georgia, serif;
+  opacity: .12;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.black-graphic {
+  font-size: 180px;
+  right: 50px;
+  top: 30px;
+}
+
+.minimal-graphic {
+  font-size: 180px;
+  right: 50px;
+  top: 20px;
+}
+
+.letter-graphic {
+  font-size: 170px;
+  right: 50px;
+  top: 25px;
+}
+
+.symbol-graphic {
+  font-size: 150px;
+  right: 55px;
+  top: 35px;
+}
+
+/* =========================================
+   GALLERY
+   ========================================= */
+
+.gallery-section {
+  background: #e8e7e2;
+  color: #151515;
+  padding: 105px 0;
+}
+
+.gallery-section .section-kicker {
+  color: #777;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin: 22px 0 35px;
+}
+
+.section-heading p {
+  font-size: 12px;
+  color: #777;
+  margin: 8px 0 0;
+}
+
+.collection-count {
+  font: 9px Arial;
+  letter-spacing: 1.5px;
+  color: #777;
+  direction: ltr;
+}
+
+.gallery-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #aaa;
+  padding: 5px 0;
+  width: 230px;
+}
+
+.search-box span {
+  font-size: 24px;
+  color: #777;
+}
+
+.search-box input {
+  background: none;
+  border: 0;
+  outline: 0;
+  font: 12px "Vazirmatn";
+  width: 100%;
+  color: #111;
+}
+
+.filter-row {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.filter {
+  border: 1px solid #bbb;
+  background: transparent;
+  padding: 6px 15px;
+  border-radius: 30px;
+  font: 11px "Vazirmatn";
+  cursor: pointer;
+  color: #555;
+  transition: .2s ease;
+}
+
+.filter.active,
+.filter:hover {
+  background: #171717;
+  color: #fff;
+  border-color: #171717;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px 16px;
+}
+
+.tattoo-card {
+  min-width: 0;
+}
+
+.tattoo-visual {
+  height: 310px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #c9c7c1;
+  color: #161616;
+}
+
+.tattoo-visual:before {
+  content: "";
+  position: absolute;
+  width: 70%;
+  height: 130%;
+  border: 1px solid #999;
+  border-radius: 50%;
+  transform: rotate(22deg);
+  opacity: .45;
+}
+
+.visual-tag {
+  position: absolute;
+  top: 14px;
+  left: 15px;
+  font: 9px Arial;
+  letter-spacing: 1.4px;
+  color: #555;
+  direction: ltr;
+}
+
+.visual-note {
+  position: absolute;
+  bottom: 15px;
+  right: 16px;
+  font: 8px Arial;
+  letter-spacing: 2px;
+  color: #555;
+  direction: ltr;
+}
+
+.lion-symbol {
+  font-size: 140px;
+  line-height: 1;
+  color: #161616;
+  text-shadow: 4px 4px 0 #aaa;
+  transform: rotate(-12deg);
+}
+
+.moon-symbol {
+  font: 190px Georgia;
+  color: #202020;
+  transform: rotate(-20deg);
+}
+
+.type-symbol {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
+  transform: rotate(-8deg);
+}
+
+.compass-symbol {
+  font-size: 170px;
+  color: #252525;
+}
+
+.abstract-symbol {
+  font: 200px Georgia;
+  color: #171717;
+  transform: rotate(-25deg);
+}
+
+.line-symbol {
+  font: 190px Georgia;
+  color: #171717;
+}
+
+.visual-lion {
+  background: linear-gradient(140deg, #d2d0ca, #aaa9a4);
+}
+
+.visual-moon {
+  background: linear-gradient(25deg, #b9b8b2, #e0dfd9);
+}
+
+.visual-type {
+  background: #d5d3cd;
+}
+
+.visual-compass {
+  background: linear-gradient(130deg, #d9d7d1, #b7b5af);
+}
+
+.visual-abstract {
+  background: #c1bfba;
+}
+
+.visual-line {
+  background: linear-gradient(30deg, #e1dfd9, #bdbbb5);
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 2px;
+  border-bottom: 1px solid #c5c3bd;
+}
+
+.card-info h3 {
+  font-size: 14px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.card-info p {
+  font-size: 10px;
+  color: #777;
+  margin: 1px 0;
+}
+
+.card-info > span {
+  font: 10px Arial;
+  color: #888;
+  padding-top: 5px;
+}
+
+.disclaimer {
+  font-size: 10px;
+  color: #777;
+  margin-top: 25px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 35px;
+  color: #666;
+}
+
+/* =========================================
+   MEANING SECTION
+   ========================================= */
+
+.meaning-section {
+  padding-top: 115px;
+  padding-bottom: 115px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.meaning-art {
+  height: 430px;
+  background: radial-gradient(circle, #343434, #151515 60%, #0b0b0b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.meaning-art:before,
+.meaning-art:after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 1px solid #555;
+  border-radius: 50%;
+}
+
+.meaning-art:after {
+  width: 220px;
+  height: 220px;
+  border-style: dashed;
+}
+
+.meaning-art span {
+  font-size: 180px;
+  color: #aaa;
+  z-index: 1;
+}
+
+.meaning-art small {
+  position: absolute;
+  bottom: 25px;
+  font: 9px Arial;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+.meaning-copy h2 {
+  margin: 22px 0;
+}
+
+.meaning-copy > p {
+  font-size: 12px;
+  color: #999;
+  max-width: 440px;
+}
+
+.meaning-list {
+  margin-top: 30px;
+  border-top: 1px solid #333;
+}
+
+.meaning-list a {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 13px 0;
+  border-bottom: 1px solid #333;
+  font-size: 12px;
+}
+
+.meaning-list a span {
+  font: 10px Arial;
+  color: #777;
+}
+
+.meaning-list a b {
+  margin-right: auto;
+  font-size: 16px;
+  color: #888;
+}
+
+/* =========================================
+   LETTERING
+   ========================================= */
+
+.lettering-section {
+  background: #1b1b1b;
+  padding: 100px 0;
+}
+
+.lettering-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.lettering-inner h2 {
+  margin: 22px 0;
+}
+
+.lettering-inner p {
+  font-size: 12px;
+  color: #aaa;
+  max-width: 450px;
+  margin-bottom: 28px;
+}
+
+.lettering-sample {
+  height: 300px;
+  border: 1px solid #4a4a4a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(145deg, #252525, #111);
+}
+
+.lettering-sample:before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid #333;
+}
+
+.lettering-sample > span {
+  font: 70px Georgia;
+  color: #666;
+  line-height: .7;
+}
+
+.lettering-sample strong {
+  font-size: 50px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.lettering-sample small {
+  font: 9px Arial;
+  letter-spacing: 4px;
+  color: #777;
+  margin-top: 12px;
+}
+
+/* =========================================
+   GUIDES
+   ========================================= */
+
+.guides-section {
+  padding-top: 105px;
+  padding-bottom: 110px;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.guide-card {
+  border: 1px solid #333;
+  padding: 25px;
+  min-height: 210px;
+  position: relative;
+  transition: .2s ease;
+}
+
+.guide-card:hover {
+  background: #171717;
+  border-color: #777;
+  transform: translateY(-3px);
+}
+
+.guide-card > span {
+  font: 9px Arial;
+  letter-spacing: 1.5px;
+  color: #777;
+  direction: ltr;
+}
+
+.guide-card h3 {
+  font-size: 17px;
+  margin: 27px 0 8px;
+}
+
+.guide-card p {
+  font-size: 11px;
+  color: #888;
+}
+
+.guide-card b {
+  position: absolute;
+  left: 22px;
+  bottom: 20px;
+  color: #888;
+}
+
+/* =========================================
+   CONTACT
+   ========================================= */
+
+.contact-section {
+  background: #deddd8;
+  color: #151515;
+  padding: 90px 0;
+}
+
+.contact-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact-inner .section-kicker {
+  color: #777;
+}
+
+.contact-inner h2 {
+  margin: 20px 0;
+}
+
+.contact-inner p {
+  font-size: 12px;
+  color: #666;
+}
+
+.contact-stamp {
+  width: 185px;
+  height: 185px;
+  border: 1px solid #888;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  font: 900 27px/.9 Arial;
+  letter-spacing: 1px;
+  transform: rotate(-12deg);
+  flex-shrink: 0;
+}
+
+.contact-stamp span {
+  color: #777;
+}
+
+.contact-stamp small {
+  font: 7px Arial;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.footer {
+  padding: 35px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer p {
+  font-size: 11px;
+  color: #888;
+}
+
+.copyright {
+  font: 8px Arial;
+  letter-spacing: 1.2px;
+  color: #666;
+  direction: ltr;
+}
+
+.footer-brand .brand-mark {
+  font-size: 24px;
+}
+
+.footer-brand .brand-name {
+  font-size: 11px;
+}
+
+.footer-brand .brand-name small {
+  font-size: 7px;
+}
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 850px) {
+
+  .main-nav {
+    gap: 14px;
+  }
+
   .hero {
-    min-height: 760px;
-    padding: 75px 7% 45px;
+    min-height: 620px;
+    padding-right: 8%;
     background-position: center 30%;
   }
 
   .hero-content {
-    max-width: 100%;
+    max-width: 500px;
   }
 
-  .hero h1 {
-    font-size: 54px;
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
-  .hero-copy {
-    color: #ddd;
+  .meaning-section {
+    gap: 35px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .intro-grid {
+    gap: 35px;
   }
 }
 
+/* =========================================
+   MOBILE
+   ========================================= */
 
-/* BRICE TATTOO - MOBILE HERO REFINEMENT */
 @media (max-width: 620px) {
 
+  /* HEADER */
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  .site-header {
+    height: 68px;
+    padding: 0 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    right: 0;
+    left: 0;
+    background: #111;
+    padding: 18px 7%;
+    flex-direction: column;
+    gap: 15px;
+    border-bottom: 1px solid #333;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .brand-mark {
+    font-size: 26px;
+  }
+
+  .brand-name {
+    font-size: 12px;
+  }
+
+  /* HERO MOBILE */
   .hero {
     min-height: 690px;
     padding: 55px 7% 38px;
@@ -82,20 +1069,16 @@
     background-image:
       linear-gradient(
         to top,
-        rgba(11,11,11,.96) 0%,
-        rgba(11,11,11,.65) 30%,
-        transparent 72%
+        rgba(11,11,11,.98) 0%,
+        rgba(11,11,11,.80) 25%,
+        rgba(11,11,11,.20) 60%,
+        rgba(11,11,11,.08) 100%
       ),
-      linear-gradient(
-        90deg,
-        rgba(11,11,11,.10),
-        rgba(11,11,11,.20)
-      ),
-      url("hero-tattoo.webp") !important;
+      url("hero-tattoo.webp");
 
-    background-size: cover !important;
-    background-position: center 24% !important;
-    background-repeat: no-repeat !important;
+    background-size: cover;
+    background-position: center 24%;
+    background-repeat: no-repeat;
   }
 
   .hero-content {
@@ -116,6 +1099,7 @@
     max-width: 100%;
     font-size: 13px;
     line-height: 2;
+    color: #ddd;
   }
 
   .hero-actions {
@@ -132,14 +1116,231 @@
   .vertical-label {
     display: none !important;
   }
+
+  /* GENERAL SECTIONS */
+  .section-wrap {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .intro,
+  .gallery-section,
+  .guides-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 32px;
+  }
+
+  .intro h2,
+  .section-heading h2,
+  .meaning-copy h2,
+  .lettering-inner h2,
+  .contact-inner h2 {
+    font-size: 43px;
+  }
+
+  /* CATEGORY */
+  .category-card {
+    min-height: 180px;
+    padding: 14px;
+  }
+
+  .category-card strong {
+    font-size: 18px;
+  }
+
+  .cat-graphic {
+    right: 25px;
+  }
+
+  /* GALLERY */
+  .gallery-tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .gallery-grid {
+    gap: 18px 10px;
+  }
+
+  .tattoo-visual {
+    height: 225px;
+  }
+
+  .lion-symbol {
+    font-size: 100px;
+  }
+
+  .moon-symbol {
+    font-size: 140px;
+  }
+
+  .type-symbol {
+    font-size: 43px;
+  }
+
+  .compass-symbol {
+    font-size: 125px;
+  }
+
+  .abstract-symbol {
+    font-size: 140px;
+  }
+
+  .line-symbol {
+    font-size: 135px;
+  }
+
+  .card-info h3 {
+    font-size: 12px;
+  }
+
+  .card-info p {
+    font-size: 9px;
+  }
+
+  .collection-count {
+    display: none;
+  }
+
+  /* MEANING */
+  .meaning-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .meaning-art {
+    height: 280px;
+  }
+
+  .meaning-art span {
+    font-size: 130px;
+  }
+
+  /* LETTERING */
+  .lettering-section {
+    padding: 75px 0;
+  }
+
+  .lettering-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .lettering-sample {
+    height: 250px;
+  }
+
+  .lettering-sample strong {
+    font-size: 42px;
+  }
+
+  /* GUIDES */
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-card {
+    min-height: 170px;
+  }
+
+  /* CONTACT */
+  .contact-section {
+    padding: 70px 0;
+  }
+
+  .contact-inner {
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .contact-stamp {
+    width: 110px;
+    height: 110px;
+    font-size: 17px;
+    margin-top: 35px;
+  }
+
+  .contact-stamp small {
+    font-size: 5px;
+  }
+
+  /* FOOTER */
+  .footer {
+    flex-wrap: wrap;
+  }
+
+  .footer p {
+    order: 3;
+    width: 100%;
+    margin: 0;
+  }
+
+  .copyright {
+    font-size: 7px;
+  }
 }
 
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
 @media (max-width: 390px) {
+
+  .hero {
+    min-height: 660px;
+    background-position: center 24%;
+  }
+
   .hero h1 {
     font-size: 45px;
   }
 
-  .hero {
-    min-height: 660px;
+  .category-card {
+    min-height: 165px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tattoo-visual {
+    height: 190px;
+  }
+
+  .filter {
+    padding: 5px 11px;
+  }
+
+  .contact-stamp {
+    display: none;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
   }
 }
